@@ -1,5 +1,8 @@
 # Alef
 
+## Live App
+[Deployed Streamlit App](https://alef-ai.streamlit.app)
+
     pip install -r requirements.txt
     streamlit run app.py
 
